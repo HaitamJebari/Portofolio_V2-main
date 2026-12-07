@@ -306,6 +306,8 @@ document.addEventListener("keydown", (e) => {
 
 
 console.clear();
+//End Mobile Navbar
+
 gsap.registerPlugin(ScrollTrigger, MotionPathPlugin);
 
 let ctx;
@@ -355,4 +357,3 @@ function createTimeline() {
 createTimeline();
 window.addEventListener("resize", createTimeline);
 
-//End Mobile Navbar
